@@ -188,7 +188,7 @@ RT.worksData = [
     images: ['title', 1, 2, 3, 4] },
   /* 박희성, 이효빈 */
   { id: 'park-heesung-camera', title: '삶을 정리하는 마지막 서비스, 단장', group: 'camera',
-    designers: ['park-heesung', 'lee-hyobin'], order: { 'park-heesung': 1, 'lee-hyobin': 1 },
+    designers: ['park-heesung', 'lee-hyobin'], order: { 'park-heesung': 1, 'lee-hyobin': 2 },
     images: ['title', 1, 2, 3, 4, 5, 6] },
   /* 서지우, 양주연 */
   { id: 'seo-jiwoo-cd', title: 'ERROR 404:HERO', group: 'cd',
@@ -448,7 +448,7 @@ RT.worksData = [
     images: ['title', 1, 2, 3, 4] },
   /* 최유정, 이효빈 */
   { id: 'choi-yoojeong-mouse', title: 'MY LAST ARCHIVE', group: 'mouse',
-    designers: ['choi-yoojeong', 'lee-hyobin'], order: { 'choi-yoojeong': 3, 'lee-hyobin': 2 },
+    designers: ['choi-yoojeong', 'lee-hyobin'], order: { 'choi-yoojeong': 3, 'lee-hyobin': 3 },
     images: ['title', 1, 2, 3, 4, 5, 6] },
   /* 최한영, 한다인 */
   { id: 'choi-hanyoung-spaghetti', title: 'Geminiminimini', group: 'spaghetti',
@@ -505,10 +505,10 @@ RT.worksData = [
   /* ———— 2026-11-26 추가: 도록 PDF 에는 있지만 이미지가 아직 없는 작품 ————
      이미지를 받으면 assets/img/works/<id>/ 에 thumb.webp · title.webp · 1.webp … 를 넣고
      아래 항목의 thumb: false 를 지우고 images 에 ['title', 1, 2 …] 를 적으면 됩니다. */
-  /* 김도겸, 서지우 — 이미지 준비 중 */
+  /* 김도겸, 서지우 — 2026-12 이미지 추가 (김도겸 폴더 1) */
   { id: 'kim-dohkeom-ratatouille', title: 'Feel Your Moment', group: 'ratatouille',
-    designers: ['kim-dohkeom', 'seo-jiwoo'], order: { 'kim-dohkeom': 1, 'seo-jiwoo': 4 }, thumb: false,
-    images: [] },
+    designers: ['kim-dohkeom', 'seo-jiwoo'], order: { 'kim-dohkeom': 1, 'seo-jiwoo': 4 },
+    images: ['title', 1, 2, 3, 4, 5, 6] },
   /* 최하민 — 이미지 준비 중 */
   { id: 'choi-hamin-ratatouille', title: 'Stranger Things : The Signal', group: 'ratatouille',
     designers: ['choi-hamin'], order: { 'choi-hamin': 1 }, thumb: false,
@@ -517,30 +517,30 @@ RT.worksData = [
   { id: 'choi-hamin-smartphone', title: 'SOS', group: 'smartphone',
     designers: ['choi-hamin', 'jo-yeseul'], order: { 'choi-hamin': 2, 'jo-yeseul': 1 }, thumb: false,
     images: [] },
-  /* 김도겸 — 이미지 준비 중 */
+  /* 김도겸 — 2026-12 이미지 추가 (김도겸 폴더 3) */
   { id: 'kim-dohkeom-cd', title: 'LAST HUMAN', group: 'cd',
-    designers: ['kim-dohkeom'], order: { 'kim-dohkeom': 2 }, thumb: false,
-    images: [] },
-  /* 김수민, 임송운 — 이미지 준비 중 */
+    designers: ['kim-dohkeom'], order: { 'kim-dohkeom': 3 },
+    images: ['title', 1, 2, 3, 4, 5, 6] },
+  /* 김수민, 임송운 — 2026-12 이미지 추가 (임송운 폴더 3) */
   { id: 'kim-soomin-headset', title: '아동 범죄 예방 웨어러블, NUBI', group: 'headset',
-    designers: ['kim-soomin', 'yim-songun'], order: { 'kim-soomin': 3, 'yim-songun': 2 }, thumb: false,
-    images: [] },
-  /* 임송운 — 이미지 준비 중 */
-  { id: 'yim-songun-visual', title: '미리고 MIRIGO, 늦지 않는 약속의 시작', group: 'visual',
-    designers: ['yim-songun'], order: { 'yim-songun': 3 }, thumb: false,
-    images: [] },
+    designers: ['kim-soomin', 'yim-songun'], order: { 'kim-soomin': 3, 'yim-songun': 3 },
+    images: ['title', 1, 2, 3, 4, 5, 6] },
+  /* 임송운 — 2026-12 이미지 추가 (임송운 폴더 2) */
+  { id: 'yim-songun-visual', title: '미리고 MIRIGO, 늦지 않는 약속의 시작', group: 'visual', subject: '전공연구프로젝트 (시각)',
+    designers: ['yim-songun'], order: { 'yim-songun': 2 },
+    images: ['title', 1, 2, 3, 4, 5, 6] },
   /* 백채환, 정윤서 — 이미지 준비 중 */
   { id: 'baek-chaehwan-spaghetti', title: 'ELIZA', group: 'spaghetti',
     designers: ['baek-chaehwan', 'jeong-yoonseo'], order: { 'baek-chaehwan': 1, 'jeong-yoonseo': 4 }, thumb: false,
     images: [] },
-  /* 박성헌, 권태린 — 이미지 준비 중 */
+  /* 박성헌, 권태린 — 2026-12 이미지 추가 (박성헌 폴더 1 · 5.webp 는 GIF 를 움직이는 WebP 로 변환) */
   { id: 'park-sungheon-spaghetti', title: '아이아이합창단', group: 'spaghetti',
-    designers: ['park-sungheon', 'kwon-taerin'], order: { 'park-sungheon': 1, 'kwon-taerin': 4 }, thumb: false,
-    images: [] },
-  /* 이효빈 — 이미지 준비 중 */
+    designers: ['park-sungheon', 'kwon-taerin'], order: { 'park-sungheon': 1, 'kwon-taerin': 4 },
+    images: ['title', 1, 2, 3, 4, 5, 6] },
+  /* 이효빈 — 2026-12 이미지 추가 (이효빈 폴더 1 · 4.webp 는 GIF 를 움직이는 WebP 로 변환) */
   { id: 'lee-hyobin-spaghetti', title: 'DON\'T WAKE ME', group: 'spaghetti',
-    designers: ['lee-hyobin'], order: { 'lee-hyobin': 3 }, thumb: false,
-    images: [] },
+    designers: ['lee-hyobin'], order: { 'lee-hyobin': 1 },
+    images: ['title', 1, 2, 3, 4, 5, 6] },
   /* 조예슬 — 이미지 준비 중 */
   { id: 'jo-yeseul-spaghetti', title: 'UnUI', group: 'spaghetti',
     designers: ['jo-yeseul'], order: { 'jo-yeseul': 2 }, thumb: false,
@@ -549,30 +549,30 @@ RT.worksData = [
   { id: 'choi-hamin-canape', title: 'DOODLE BREW', group: 'canape',
     designers: ['choi-hamin', 'jo-yeseul'], order: { 'choi-hamin': 3, 'jo-yeseul': 3 }, thumb: false,
     images: [] },
-  /* 최유정, 강동우 — 이미지 준비 중 */
+  /* 최유정, 강동우 — 2026-12 썸네일 추가 (강동우 폴더: 썸네일만 있고 작품 이미지 폴더는 비어 있음 → 작품 페이지에 썸네일이 포스터처럼 보임) */
   { id: 'choi-yoojeong-camera', title: '폐전', group: 'camera',
-    designers: ['choi-yoojeong', 'kang-dongwoo'], order: { 'choi-yoojeong': 4, 'kang-dongwoo': 1 }, thumb: false,
+    designers: ['choi-yoojeong', 'kang-dongwoo'], order: { 'choi-yoojeong': 4, 'kang-dongwoo': 1 },
     images: [] },
-  /* 박성헌, 엄재현 — 이미지 준비 중 */
+  /* 박성헌, 엄재현 — 2026-12 이미지 추가 (박성헌 폴더 2) */
   { id: 'park-sungheon-camera', title: '생각을 보세요', group: 'camera',
-    designers: ['park-sungheon', 'eom-jaehyeon'], order: { 'park-sungheon': 2, 'eom-jaehyeon': 1 }, thumb: false,
-    images: [] },
+    designers: ['park-sungheon', 'eom-jaehyeon'], order: { 'park-sungheon': 2, 'eom-jaehyeon': 1 },
+    images: ['title', 1, 2, 3, 4, 5] },
   /* 백채환, 최한영 — 이미지 준비 중 */
   { id: 'baek-chaehwan-camera', title: 'Say it Anyway!', group: 'camera',
     designers: ['baek-chaehwan', 'choi-hanyoung'], order: { 'baek-chaehwan': 2, 'choi-hanyoung': 2 }, thumb: false,
     images: [] },
-  /* 강동우, 전한결, 이종윤 — 이미지 준비 중 */
+  /* 강동우, 전한결, 이종윤 — 2026-12 이미지 추가 (강동우 폴더 VFX · 이종윤 폴더 2 · 3 앞의 1번 작품) */
   { id: 'kang-dongwoo-mouse', title: 'Atman', group: 'mouse',
-    designers: ['kang-dongwoo', 'jeon-hangyeol', 'lee-jongyoon'], order: { 'kang-dongwoo': 2, 'jeon-hangyeol': 3, 'lee-jongyoon': 4 }, thumb: false,
-    images: [] },
-  /* 박성헌, 엄재현 — 이미지 준비 중 */
+    designers: ['kang-dongwoo', 'jeon-hangyeol', 'lee-jongyoon'], order: { 'kang-dongwoo': 2, 'jeon-hangyeol': 3, 'lee-jongyoon': 1 },
+    images: ['title', 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23] },
+  /* 박성헌, 엄재현 — 2026-12 이미지 추가 (박성헌 폴더 3 · 5.webp 는 GIF 를 움직이는 WebP 로 변환) */
   { id: 'park-sungheon-mouse', title: '얼굴 없는 영웅', group: 'mouse',
-    designers: ['park-sungheon', 'eom-jaehyeon'], order: { 'park-sungheon': 3, 'eom-jaehyeon': 2 }, thumb: false,
-    images: [] },
-  /* 김도겸, 임정연 — 이미지 준비 중 */
+    designers: ['park-sungheon', 'eom-jaehyeon'], order: { 'park-sungheon': 3, 'eom-jaehyeon': 2 },
+    images: ['title', 1, 2, 3, 4, 5, 6] },
+  /* 김도겸, 임정연 — 2026-12 이미지 추가 (김도겸 폴더 2) */
   { id: 'kim-dohkeom-mouse', title: '있잖아, 내 인형은 살아있어!', group: 'mouse',
-    designers: ['kim-dohkeom', 'lim-jungyeon'], order: { 'kim-dohkeom': 3, 'lim-jungyeon': 3 }, thumb: false,
-    images: [] },
+    designers: ['kim-dohkeom', 'lim-jungyeon'], order: { 'kim-dohkeom': 2, 'lim-jungyeon': 3 },
+    images: ['title', 1, 2, 3, 4, 5] },
   /* 백채환, 최윤영, 최한영 — 이미지 준비 중 */
   { id: 'baek-chaehwan-mouse', title: 'GOTYA!', group: 'mouse',
     designers: ['baek-chaehwan', 'choi-yoonyoung', 'choi-hanyoung'], order: { 'baek-chaehwan': 3, 'choi-yoonyoung': 1, 'choi-hanyoung': 3 }, thumb: false,

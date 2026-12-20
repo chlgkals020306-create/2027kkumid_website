@@ -112,10 +112,12 @@ RT.data = {
   film: {
     title: ['MAIN FILM'],
     body: ['파인다이닝을 모티브로 졸업전시의 컨셉과 작품을 소개하는 메인 영상입니다'],
-    /* Temporary film cut from the Figma stills — replace src/poster with the real film (16:9). */
-    src: 'assets/video/main-film-placeholder.mp4',
+    /* Main film (RARETASTE_MAIN, 2026-12): 1920×1080 · 24fps · 75.6s, re-encoded for the web
+       (H.264 CRF 19, same picture / colour / sound, moov at the front so it starts streaming at once).
+       poster = the film's first frame, so nothing jumps when playback starts. */
+    src: 'assets/video/main-film.mp4',
     poster: 'assets/video/main-film-poster.jpg',
-    placeholder: true
+    placeholder: false
   },
 
   offline: {

@@ -42,7 +42,7 @@ assets/img, assets/video
 
 | 항목 | 위치 |
 | --- | --- |
-| 메인 필름 (임시 영상) | `data.js` › `film.src`, `film.poster` → 16:9 mp4, 교체 후 `placeholder: false` |
+| 메인 필름 | 2026-12 실제 영상(RARETASTE_MAIN)으로 교체 완료: `assets/video/main-film.mp4`(1920×1080 · 24fps · 75.6초 · 소리 포함, 웹용 H.264 로 다시 인코딩해 104MB → 62MB, 화면 · 색 · 길이는 원본 그대로), 포스터 `main-film-poster.jpg` 는 영상 첫 장면. 다시 바꿀 때는 같은 이름으로 덮어쓰거나 `data.js` › `film.src`, `film.poster` 경로를 바꾸세요. GitHub Pages 는 파일 하나가 100MB 를 넘으면 올라가지 않으니, 원본이 크면 웹용으로 다시 인코딩해서 넣으세요 |
 | 전시 정보 · 오시는 길 · 주차 안내 | `data.js` › `offline.groups[]` — 줄(`rows`: 라벨 + 내용, `note` 는 회색 보조 줄)과 약도(`map`)로 구성. 약도는 Figma 에서 내보낸 `assets/img/map-directions.svg`, `map-parking.svg` (같은 이름으로 덮어쓰면 교체) |
 | 인트로 로고 애니메이션 | `assets/img/logo-anim/000–085.webp` (logo.mov 에서 추출한 흰색+알파 프레임). 색 · 속도 · 시작 지연은 `data.js` › `intro.logoAnim` 의 `color`, `fps`, `delay`. 영상을 바꾸면 같은 크기(660×458)로 프레임을 다시 뽑아 덮어쓰고 `count` 를 맞추세요 |
 | 테이블 · 컨셉 · 과목 사진 | 포스터 원본에서 기존과 같은 구도로 다시 잘라 2배 크기로 넣었습니다: `assets/img/table.webp`(2586×3172 · 1293×1586 비율 유지), `concept-1.webp`(2586×1080) · `concept-2.webp`(1520×1700 — Figma 에 들어 있는 원본에서), `concept-3.webp`(2586×1700), 과목 표지 `works/<과목id>.webp`(2838×1692), 디쉬 카드 `subjects/<과목id>.webp`(808×808). 같은 이름 · 같은 비율로 덮어쓰면 교체됩니다 |
