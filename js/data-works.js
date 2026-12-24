@@ -202,14 +202,14 @@ RT.worksData = [
   { id: 'seol-suhyeon-smartphone', title: '한땀', group: 'smartphone',
     designers: ['seol-suhyeon', 'cho-hyena'], order: { 'seol-suhyeon': 3, 'cho-hyena': 3 },
     images: ['title', 1, 2, 3, 4, 5, 6] },
-  /* 설수현 — 썸네일만 제출 */
+  /* 설수현 — 2026-12-24 작품 이미지 추가 (ARVR 폴더 · 썸네일은 기존 것 유지) */
   { id: 'seol-suhyeon-headset', title: 'LOOP', group: 'headset',
     designers: ['seol-suhyeon'], order: { 'seol-suhyeon': 0.7 },
-    images: [] },
-  /* 설수현 — 썸네일만 제출 */
+    images: ['title', 1, 2, 3, 4, 5, 6] },
+  /* 설수현 — 2026-12-24 작품 이미지 추가 (전연프(디지털) 폴더 · 썸네일은 기존 것 유지) */
   { id: 'seol-suhyeon-ratatouille', title: 'HPIX 브랜드 프로모션', group: 'ratatouille',
     designers: ['seol-suhyeon'], order: { 'seol-suhyeon': 0.4 },
-    images: [] },
+    images: ['title', 1, 2, 3, 4, 5] },
   /* 소주희, 윤서빈 */
   { id: 'so-juhui-spaghetti', title: '양초의 밤', group: 'spaghetti',
     designers: ['so-juhui', 'yoon-seobin'], order: { 'so-juhui': 1, 'yoon-seobin': 1 },
