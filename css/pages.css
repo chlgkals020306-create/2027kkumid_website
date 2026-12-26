@@ -182,7 +182,7 @@
 .work-media__item:nth-child(4n + 2) { background: #cfcfcf; }
 .work-media__item:nth-child(4n + 3) { background: #e2e2e2; }
 .work-media__item:nth-child(4n + 4) { background: #c8c8c8; }
-.work-media__item img { width: 100%; height: 100%; object-fit: cover; }
+.work-media__item img, .work-media__item video { display: block; width: 100%; height: 100%; object-fit: cover; }
 .work-media__ph { position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: 0.5em; text-align: center; color: rgba(15, 7, 3, 0.3); }
 .work-media__ph b { font-family: var(--font-display); font-weight: 700; font-size: max(calc(34px * var(--fl)), calc(64 * var(--px))); line-height: 1; letter-spacing: -0.03em; }
 .work-media__ph span { font-weight: 500; font-size: max(calc(12px * var(--fl)), calc(14 * var(--px))); letter-spacing: 0.02em; }

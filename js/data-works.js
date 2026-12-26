@@ -12,6 +12,7 @@
      images    work page, top to bottom: 'title' = title image, then the sub images by number.
                Each name is a file in the work's folder (title.webp, 1.webp …);
                a full path ('assets/…/x.webp') works too.
+               'N.mp4' = silent looping clip N.mp4 in the same folder, with N.webp as its poster.
      thumb     false → no thumbnail yet (grey placeholder)
    Images: assets/img/works/<id>/thumb.webp · title.webp · 1.webp …
    ———————————————————————————————————————————————————————————————————————————— */
@@ -529,10 +530,10 @@ RT.worksData = [
   { id: 'yim-songun-visual', title: '미리고 MIRIGO, 늦지 않는 약속의 시작', group: 'visual', subject: '전공연구프로젝트 (시각)',
     designers: ['yim-songun'], order: { 'yim-songun': 2 },
     images: ['title', 1, 2, 3, 4, 5, 6] },
-  /* 백채환, 정윤서 — 이미지 준비 중 */
+  /* 백채환, 정윤서 — 2026-12-26 이미지 추가 (백채환 폴더 1) */
   { id: 'baek-chaehwan-spaghetti', title: 'ELIZA', group: 'spaghetti',
-    designers: ['baek-chaehwan', 'jeong-yoonseo'], order: { 'baek-chaehwan': 1, 'jeong-yoonseo': 4 }, thumb: false,
-    images: [] },
+    designers: ['baek-chaehwan', 'jeong-yoonseo'], order: { 'baek-chaehwan': 1, 'jeong-yoonseo': 4 },
+    images: ['title', 1, 2, 3, 4, 5] },
   /* 박성헌, 권태린 — 2026-12 이미지 추가 (박성헌 폴더 1 · 5.webp 는 GIF 를 움직이는 WebP 로 변환) */
   { id: 'park-sungheon-spaghetti', title: '아이아이합창단', group: 'spaghetti',
     designers: ['park-sungheon', 'kwon-taerin'], order: { 'park-sungheon': 1, 'kwon-taerin': 4 },
@@ -553,14 +554,14 @@ RT.worksData = [
   { id: 'choi-yoojeong-camera', title: '폐전', group: 'camera',
     designers: ['choi-yoojeong', 'kang-dongwoo'], order: { 'choi-yoojeong': 4, 'kang-dongwoo': 1 },
     images: [] },
-  /* 박성헌, 엄재현 — 2026-12 이미지 추가 (박성헌 폴더 2) */
+  /* 박성헌, 엄재현 — 2026-12 이미지 추가 (박성헌 폴더 2 · 6 은 GIF 를 소리 없는 반복 영상으로 변환, 6.webp 는 그 포스터) */
   { id: 'park-sungheon-camera', title: '생각을 보세요', group: 'camera',
     designers: ['park-sungheon', 'eom-jaehyeon'], order: { 'park-sungheon': 2, 'eom-jaehyeon': 1 },
-    images: ['title', 1, 2, 3, 4, 5] },
-  /* 백채환, 최한영 — 이미지 준비 중 */
+    images: ['title', 1, 2, 3, 4, 5, '6.mp4'] },
+  /* 백채환, 최한영 — 2026-12-26 이미지 추가 (3 · 6 은 GIF 를 소리 없는 반복 영상으로 변환, 같은 번호의 webp 는 포스터) */
   { id: 'baek-chaehwan-camera', title: 'Say it Anyway!', group: 'camera',
-    designers: ['baek-chaehwan', 'choi-hanyoung'], order: { 'baek-chaehwan': 2, 'choi-hanyoung': 2 }, thumb: false,
-    images: [] },
+    designers: ['baek-chaehwan', 'choi-hanyoung'], order: { 'baek-chaehwan': 2, 'choi-hanyoung': 2 },
+    images: ['title', 1, 2, '3.mp4', 4, 5, '6.mp4', 7, 8] },
   /* 강동우, 전한결, 이종윤 — 2026-12 이미지 추가 (강동우 폴더 VFX · 이종윤 폴더 2 · 3 앞의 1번 작품) */
   { id: 'kang-dongwoo-mouse', title: 'Atman', group: 'mouse',
     designers: ['kang-dongwoo', 'jeon-hangyeol', 'lee-jongyoon'], order: { 'kang-dongwoo': 2, 'jeon-hangyeol': 3, 'lee-jongyoon': 1 },
@@ -573,8 +574,8 @@ RT.worksData = [
   { id: 'kim-dohkeom-mouse', title: '있잖아, 내 인형은 살아있어!', group: 'mouse',
     designers: ['kim-dohkeom', 'lim-jungyeon'], order: { 'kim-dohkeom': 2, 'lim-jungyeon': 3 },
     images: ['title', 1, 2, 3, 4, 5] },
-  /* 백채환, 최윤영, 최한영 — 이미지 준비 중 */
+  /* 백채환, 최윤영, 최한영 — 2026-12-26 이미지 추가 (백채환 · 최한영 폴더 3) */
   { id: 'baek-chaehwan-mouse', title: 'GOTYA!', group: 'mouse',
-    designers: ['baek-chaehwan', 'choi-yoonyoung', 'choi-hanyoung'], order: { 'baek-chaehwan': 3, 'choi-yoonyoung': 1, 'choi-hanyoung': 3 }, thumb: false,
-    images: [] }
+    designers: ['baek-chaehwan', 'choi-yoonyoung', 'choi-hanyoung'], order: { 'baek-chaehwan': 3, 'choi-yoonyoung': 1, 'choi-hanyoung': 3 },
+    images: ['title', 1, 2, 3, 4, 5] }
 ];

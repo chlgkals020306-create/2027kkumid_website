@@ -402,7 +402,7 @@ RT.site = {
     return rows;
   };
   /* Works: file names → paths, one designer → list, missing titles → visible reminder. */
-  const file = (id, v) => (/[\/.]/.test(String(v)) ? String(v) : `assets/img/works/${id}/${v}.webp`);
+  const file = (id, v) => (/^[^\/]+\.mp4$/.test(String(v)) ? `assets/img/works/${id}/${v}` : /[\/.]/.test(String(v)) ? String(v) : `assets/img/works/${id}/${v}.webp`);
   S.works.forEach((w) => {
     w.designers = w.designers || (w.designer ? [w.designer] : []);
     w.designer = w.designers[0];

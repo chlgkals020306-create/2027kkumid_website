@@ -186,7 +186,7 @@
       // works
       // Not scrubbed: once the scroll passes DZ.worksAt the bar and the works fade in on their own, one after
       // another (timing: css/pages.css › .dz__works.is-in); scrolling back above DZ.worksOff fades them out.
-      const next = shown ? p >= DZ.worksOff : p >= DZ.worksAt;
+      const next = shown ? p >= DZ.worksOff : p >= DZ.worksAt - 0.02;   // −0.02: a wheel stop 1 px short (rounding) must not leave the screen empty
       if (next !== shown) { shown = next; worksBox.classList.toggle('is-in', shown); }
       live = shown;
       worksBox.style.pointerEvents = live ? '' : 'none';
@@ -254,6 +254,12 @@
     const add = (html, cls) => { const fig = el('div', 'work-media__item' + (cls ? ' ' + cls : ''), html); fig.dataset.rv = 'fade'; media.appendChild(fig); return fig; };
     if (w.images.length) {
       w.images.forEach((src, n) => {
+        if (/\.mp4$/.test(src)) {                                    // silent loop: loaded and played only near the screen
+          const v = $('video', add(`<video src="${esc(src)}" poster="${esc(src.replace(/mp4$/, 'webp'))}" aria-label="${esc(w.title)} ${n + 1}" muted loop playsinline preload="none"></video>`));
+          v.muted = true;
+          new IntersectionObserver(([e]) => { if (e.isIntersecting) v.play().catch(() => {}); else v.pause(); }, { rootMargin: '25% 0px' }).observe(v);
+          return;
+        }
         const img = $('img', add(`<img src="${esc(src)}" alt="${esc(w.title)} ${n + 1}" loading="${n ? 'lazy' : 'eager'}" decoding="async">`));
         const fit = () => { if (img.naturalWidth) img.parentNode.style.setProperty('--ar', `${img.naturalWidth} / ${img.naturalHeight}`); };
         if (img.complete) fit(); else img.addEventListener('load', fit, { once: true });
